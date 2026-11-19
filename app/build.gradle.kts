@@ -10,7 +10,7 @@ android {
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.pamella.atividade4"
+        applicationId = "com.julia.atividade4"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
